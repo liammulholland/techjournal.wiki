@@ -48,6 +48,7 @@ And used the command IPCONFIG from the workstation as proof of RDP connection fr
 10. 32 = 00101101
 11. I'm on Linux and I will boot into Windows and replace this at some point with an actual answer (if I have not done this yet, sorry)
 12. Computer Networking and Cybersecurity
+
 13. 
 As my major is Computer Networking and Cybersecurity there are many applications for using different number systems, and converting between them. Fundamentally it is a computer science related major. Thus, making both the binary number system and the hexadecimal number system extremely important to the core of the field. Not only the core though, every single piece of information stored on a computer, or in a network, is stored using a non-decimal number system (although, this in itself is a generalization).
 
