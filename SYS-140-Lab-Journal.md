@@ -1,4 +1,4 @@
-# Lab #0
+# Lab 00
 
 In Lab 0 I:
 Pinged the SKIFF 110 workstation from my PC.
@@ -7,7 +7,7 @@ Connected to VMWare Horizon using my web browser.
 
 And used the command IPCONFIG from the workstation as proof of RDP connection from my PC to the workstation.
 
-# Lab 1
+# Lab 01
 
 1. A hexadecimal notary system is a base-16 number system. Hexadecimal numbers will start with a “0x”.
 
@@ -63,6 +63,48 @@ This brings us back to my original point of: learning about binary and other num
 (Dummies.com) Network Administration: Understanding Binary. (2020). Retrieved September 15, 2020, from https://www.dummies.com/programming/networking/network-administration-understanding-binary/
 Greenberg, A. (2017, June 03). Hacker Lexicon: What Is Password Hashing? Retrieved September 15, 2020, from https://www.wired.com/2016/06/hacker-lexicon-password-hashing/
 
+# Lab 02
+
+Liam Mulholland
+SYS 140
+Chapter 3 Lab
+09/18/20
+
+1. What type of processor is in your mobile device?
+     a. (iPhone 11 Pro) Apple A13 Processor
+     b. A larger die size than the previous gen A12 processor. A difference of 98mm^2 for the A13 and 83mm^2 for the A12. This is one of the factors that gives the A13 an advantage. As well as being clocked high at 2.66GHz as compared to 2.49GHz.
+
+Sources:
+https://www.apple.com/iphone-11-pro/specs/
+https://www.anandtech.com/show/14892/the-apple-iphone-11-pro-and-max-review/2
+https://techyorker.com/apple-a13-bionic-specifications-features-antutu-geekbench-benchmark-scores/
+
+2. Locate another model of a mobile device you chose online. Respond to the same questions as above:
+     a. (OnePlus 8 Pro) Qualcomm Snapdragon 865
+     b. It can handle internal data transfers of 7.5Gbps, it’s clocked at 2.84GHz (from the Qualcomm factory).
+     c. The Snapdragon 865 does better in most benchmarks as compared to the A13. The Snapdragon 865 has 2 more cores than the A13. As well as the higher clock speed, this is why it is faster.
+
+Sources:
+https://www.qualcomm.com/products/snapdragon-865-5g-mobile-platform
+https://www.oneplus.com/8-pro/specs?from=8pro
+https://www.androidauthority.com/snapdragon-865-beats-apple-a13-1066243/
+https://nanoreview.net/en/soc-compare/qualcomm-snapdragon-865-plus-vs-apple-a13-bionic
+
+3. They are different levels of price point. The i3 are entry grade CPUs that often are  the cheapest of the three. They have less cores and are clocked slower than the i5 and i7 branded CPUs. The i5 is the mid-range, cheaper than the i7s but more expensive than the i3s. They are a compromise of speed and cost. The i7s used to be the top of the line of consumer grade CPUs before Intel introduced the i9 line of CPUs. They have the highest cost compared to the i3 and i5s. But, they are usually a good deal faster. Side note: Any Intel processor ending in “K”, i.e. the i7-10700k, has the clock speed unlocked. Meaning it can be over (or under) clocked.
+
+Source:
+https://www.youtube.com/watch?v=GLSPub4ydiM
+https://www.digitaltrends.com/computing/intel-core-i7-vs-i9/
+
+4. I chose AMD’s Ryzen Threadripper 3990x and Intel’s i9-10900k processors to compare. These are the top desktop processors that each company currently sells. Currently AMD blows Intel out of the water, but at a much higher cost. Obviously, this means that Team Red (AMD) and Team Blue (Intel) are targeting different consumers. But, if you want the best, AMD is currently offering a $3500 CPU that has 64 cores, 128 threads. Although it’s base clock is 2.9GHz, it can turbo all the way up to 4.3GHz on all 64 cores and 128 threads! It’s based on a 7nm process, which allows for this much processor on one die. It does draw a lot of power with it’s max TDP being 280 watts. This is compared to Intel’s i9-10900k which is only $500, has 10 cores and 20 threads. It has a much higher clock speed of 3.7GHz base, and 5.3GHz at full throttle. It uses Intel’s 14nm process, and draws less than half the power at 125 watts. Which is crazy to think about, that the Threadripper 3990x only draws a maximum of 280 watts. Which makes it more efficient per core. Another factor in Team Red’s favor is that the i9-10900k only supports PCIe revision 3, whereas the Threadripper 3990x supports PCIe revision 4. This of course makes it seem like the Threadripper is the better option. But, it’s price tag being 7 times more expensive than the i9-10900k makes it seems like even though they may be the top of the line in the desktop processor world for their respective companies currently. It is like comparing apples to oranges. Or maybe strawberries to blueberries.
+
+Sources:
+https://www.amd.com/en/products/cpu/amd-ryzen-threadripper-3990x
+https://www.techpowerup.com/cpu-specs/ryzen-threadripper-3990x.c2271
+https://www.intel.com/content/www/us/en/products/processors/core/i9-processors/i9-10900k.html
+
+
+
 
 
 # Reading Journal 01
@@ -91,4 +133,27 @@ Signed and unsigned numbers:
     32bit means 2^32 possible bit patterns for a word.
     Programs will use positive and negative numbers.
     I didn’t really understand much else in this article.
+
+# Reading Journal 02
+The motherboard connects the other components of the computer together.
+The processor (CPU/central processing unit) is the component that does most of the computation.
+Intel and AMD are the main manufacturers of processors.
+The information is transferred within the motherboard using busses.
+A lot of different things can impact the speed of a computer. From the speed and how much a processor can work on things. To the speed the information that is processed can be transferred.
+A cache is a type of memory that provides fast access to the information that a processor accesses most frequently.
+L1 cache is the cache on the CPU.
+L2 cache is on the CPU die, but not in the CPU itself.
+L3 cache is a tertiary cache found on the die in high end CPUs or the motherboard.
+Cache is a glass of fruit juice.
+RAM is a pitcher of fruit juice.
+SSD/HDD is juice concentrate.
+Clock cycle is the cycle in which data is transferred and processed.
+Threading is where an application process gets broken up into smaller pieces and worked on, so it gets processed faster more efficiently. 
+An OS assigns the threads different pieces of a process to process.
+APU is a GPU inside the CPU that processes the graphics separately.
+Active listening is important.
+
+One way that pipelining may be detrimental is when you have a lot of smaller processes that get built up over time, and overload the system with too many processes.
+
+I have two operating systems on my computer, my main drive (an M.2 NVME SSD) runs Pop_OS (a Ubuntu Linux based distro), and a 2.5” SATA SSD that runs Windows 10. I have a lot of games stored on each of my OSes (including the same games on each drive so I don’t have to restart my computer and boot into a different OS if I want to switch games). So, having more storage would be beneficial to me, although at the moment I have an adequate amount of space (~500gb free of solid state storage on each drive (as well as a 1TB portable SSD) and 1.5TB of hard disk space per OS currently unused).
 
