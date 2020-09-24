@@ -157,3 +157,31 @@ One way that pipelining may be detrimental is when you have a lot of smaller pro
 
 I have two operating systems on my computer, my main drive (an M.2 NVME SSD) runs Pop_OS (a Ubuntu Linux based distro), and a 2.5” SATA SSD that runs Windows 10. I have a lot of games stored on each of my OSes (including the same games on each drive so I don’t have to restart my computer and boot into a different OS if I want to switch games). So, having more storage would be beneficial to me, although at the moment I have an adequate amount of space (~500gb free of solid state storage on each drive (as well as a 1TB portable SSD) and 1.5TB of hard disk space per OS currently unused).
 
+# Reading Journal 03
+09/23/20
+
+Memory Overview:
+RAM is an acronym that stands for “Random Access Memory”. ROM is a similar acronym that stands for “Read-only Memory”. ROM’s data can be saved even when there is no power (non-volatile), whereas RAM needs power to keep the data on it (volatile). DRAM is slow and less expensive than SRAM which is faster than DRAM but at a price. Most RAM is DRAM, but cache memory inside the CPU die is usually SRAM. 
+
+Planning a memory installation:
+A common initialism in memory is DDR which stands for “double data rate”. Currently the most recent generation of DDR is DDR4. DDR versions ending in L (i.e. “DDR4L”) means that the RAM draws power at a lower voltage than standard RAM. None of the DDR versions are compatible with one another and their slots in a motherboard. Parity means that the RAM will check for errors, and non-parity means that it will not check for errors. ECC means that the RAM will solve data errors within its data. XMP is an initialism that stands for “extreme memory-profile”, not only does this indicate that this initialism was invented in the late ‘90s or early ‘00s due to the use of an “X” in place for “extreme”, but more importantly it means that the RAM’s clock speed and voltage can be changed in the BIOS (as long as the BIOS also supports XMP).
+
+Disk caching:
+Virtual memory is the act of using hard drive space as RAM. Virtual memory is used to load larger applications than the amount of traditional RAM on the computer allows for. The amount of virtual memory on Windows machines is dynamic. Whereas on some Linux distros, they make you set the amount of virtual memory when setting up the OS.
+
+Monitoring memory usage in Windows:
+Memory usage can be monitored in real time in the Windows Task Manager. It can give you tons of information on the amount of memory installed, the amount of memory currently being used, and so much more. The page file is the file that Windows uses as the overflow when it uses too much RAM.
+
+Flash memory:
+Flash memory is becoming more and more common nowadays. It is much faster than hard disk memory. It is used in SSDs, phones, SD cards and flash drives. It is nonvolatile, and does not have to be refreshed.
+
+
+
+Based on the number of applications you typically run and the amount of physical RAM on your system, do you think your personal computer should use a larger or smaller page file.
+    Given that I do not use Windows as my daily driver, I have 32GB of RAM on my machine, and I set an GB RAM swap up when I installed Pop_OS I don’t know how relevant this question is to me. But, when I do use Windows, I rarely use anywhere close to 16GB of RAM. So, likely do not need a large paging file.
+
+Have you ever had issues with a program using excessive amounts of memory or disk space and slowing down your computer? If so, how did you identify and solve the problem?
+    I have never run into any issues with this that I can recall. As the first PC I built back in 2015 had 32GB of DDR3, and my current PC has 32GB of DDR4 RAM (and I even had 16GB for the last 2 years and never ran into any problems).
+
+Talk about your experience with using flash memory (for example, USB flash drives) in the past. Do you think making hard drives out of flash memory rather than spinning disks would be a good decision?
+    I had a SSD die on me once. I was transferring my SSD over from my old PC to my “new” PC when I built my “new” PC two years ago. SSDs are so much faster than HDDs. Therefore, for personal computing purposes, given that the price of SATA SSDs and HDDs are roughly comparable now I would always recommend using an SSD (at least as your boot drive, and to store your primary applications).
