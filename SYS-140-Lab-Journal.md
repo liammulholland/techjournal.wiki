@@ -239,7 +239,7 @@ A drive array is where you have two or more drives acting as one. Depending on t
 
 Small tracks in the hard drive, like grooves in a record. Track 0 is the most outer track, and they are numbered up from there. A cylinder is the same track, but on every individual platter in the drive. Cylinder 0 is every track 0 in a HDD. Clusters are a group of sectors. The OS sets aside one cluster for every file.
 
-#Lab Journal #5
+# Lab Journal #5
 
 Bloom's Taxonomy:
 Remembering
