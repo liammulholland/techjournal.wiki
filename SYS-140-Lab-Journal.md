@@ -220,3 +220,67 @@ Have you ever had issues with a program using excessive amounts of memory or dis
 Talk about your experience with using flash memory (for example, USB flash drives) in the past. Do you think making hard drives out of flash memory rather than spinning disks would be a good decision?
 
     I had a SSD die on me once. I was transferring my SSD over from my old PC to my “new” PC when I built my “new” PC two years ago. SSDs are so much faster than HDDs. Therefore, for personal computing purposes, given that the price of SATA SSDs and HDDs are roughly comparable now I would always recommend using an SSD (at least as your boot drive, and to store your primary applications).
+
+#Lab Journal #4
+I have used cloud storage. I think physical storage and cloud storage both have their own pros and cons, as well as individual use cases so I can’t really compare them to each other. But, I do prefer to have my data physically stored. This is so it is less vulnerable in a large data breach, and I only have to pay once for something I own permanently. 
+
+As a Linux geek, probably multileveled indexed allocation. It just seems like it could be the fastest and most reliable for most use-cases. Although, I don’t feel like I know enough about storage methods *yet* to be able to accurately comment on them. I feel like multileveled indexed allocation is probably a merger of the best ideas. I trust in Torvalds (although, if I remember correctly he has little to do with the actual development of the Linux kernel nowadays).
+
+Data can be stored physically, on hand. Or offsite in serves/in the cloud.
+Hard drives are one of the most popular and important devices used to store data. They come in 3.5 inch and 2.5 inch sizes, used most often in desktops and laptops respectively. A harddrive is made up of multiple metal disks called platters which are read by read/write heads on “actuator arms”. To conserve space, the platters are multi sided. The data is written/read on them using electromagnetism. An electric charge is applied making a magnetic field where the head nearly touches the platter (it is bad when a head touches a platter though, it can cause a head crash, aka head to disk interference). HDDs have two motors inside of them, one spins the platter, and one is used to move the arm and head. Hard drives are separated into (normally 512 byte) sections.
+
+Solid state drives are devices that use flash memory (or DRAM on older SSDs) to store data instead of spinning disks. Solid state drives are less likely to break because there are no moving parts. SSDs are also silent. Unlike on a hard drive, data cannot be exactly overwritten on an SSD. Write amplification is the minimum amount of memory that can be changed on a single request. Wear leveling is where data is written to and erased in a way that spreads it out among the SSD so one area of the SSD does not wear out faster than the others. SSDs use NAND flash memory, which means that if a 1 is present there is nothing being stored there. And if there is a 0 that means there is something being stored. SSDs used to be more expensive than HDDs but the cost of each is now evening out on smaller storage sizes.
+
+Hard drives have a system of rules they use to operate. These dictate how many heads a drive has, the cable which the drive uses, the number of devices the drive supports, the amount of data transferred at a single time, and more. There are a few common types of hard drive interfaces, IDE or integrated drive electronics (used in home computing, also known as AT attachment/ATA), and SCIC or small computer system interface (used in servers). These are the two most commonly used interfaces. Multiple devices can share the same bus on the above interfaces. The serial architecture is the most commonly used to transfer data, with Serial ATA and Serial Attached SCIC being what is used for their respective interfaces. Serial is beneficial because each device can talk with the controller via the bus (known as being able to communicate point to point).
+
+When installing a HDD it is important to correctly set it up before use, this is done by partitioning the drive and formatting the drive. Each 0-32MB of a partition uses 1 sector (as each sector is 512 bytes). When partitioning a drive you will have the primary partition, and one or more logical drives (on the boot disk). The primary partition cannot be formatted and is used to store the master boot record. Which contains information critical to the hard drive’s functioning.
+
+A drive array is where you have two or more drives acting as one. Depending on the use case it can be optimized for speed, redundancy or both speed and redundancy. RAID stands for Redundant array of independent disks. Fault tolerance is the level at which you can continue to have a functioning storage after a failure of either software or hardware. RAID can be configured in the BIOS (hardware RAID) or not in the BIOS (software RAID). Windows comes with many useful tools for setting up RAID arrays. The most common RAID arrays are RAID types 0, 1 and 5. RAID 0 is exclusively used for speed and is often less reliable than having a single drive. RAID 1 is the opposite, it is redundant for the purpose of being fault tolerant. RAID 5 is used with 3 or more drives The data is split and stored on multiple drives but it is faster than RAID 1.
+
+Small tracks in the hard drive, like grooves in a record. Track 0 is the most outer track, and they are numbered up from there. A cylinder is the same track, but on every individual platter in the drive. Cylinder 0 is every track 0 in a HDD. Clusters are a group of sectors. The OS sets aside one cluster for every file.
+
+#Lab Journal #5
+
+Bloom's Taxonomy:
+Remembering
+Understanding
+Applying
+Analyzing
+Evaluating
+Creating
+
+CAD means “computer assisted design”. CAM means “computers assisted manufacturing”.
+A GFX/CAD/CAM workstation needs to be powerful enough to handle large renders. It needs components like a good processor, a good workstation GPU (quattro series with lots of VRAM), a fast SSD, max RAM the mobo can take, large HDD(s), good color accuracy displays (maybe multiple), good input device such as a quality mouse or tablet.
+A gaming PC would need a similar setup, a GeForce gpu instead of a quattro (if you got team “green”). A good mechanical keyboard is probably also recommended and instead of a high-quality/high color accuracy monitor, a high refresh rate one is optimal.
+For video editing you pretty much need the same as the GFX/CAD computer. But with a lot of fast storage. Dual monitors are probably the best.
+A NAS device is a “network attached storage” device. It is used for storing media and sometimes media playback. It can be accessed throughout the network by many other devices. NASes often house many harddrives. On a rack, a NAS might just be a lot of hard drives connected to server. NASes are commonly configured using RAID if there are multiple drives. NASes (and any type of server) should have a fast as possible for the money NIC (gigabit currently is the standard).
+Virtualization workstations are the VM host machine (according to CompTIA). This part was confusing to read to me. It can also refer to the VM itself, but this is less common. A VM host needs to be as beefy in terms of CPU and RAM as possible. With a lot of fast storage and a fast NIC.
+A thin client is a computer that is used to access a VM remotely. This provides better security when working remotely, than storing the information on an actual computer. And is often cheaper, so long as the infrastructure is in place to support it. Both hardware and software can be virtualized on a thin client. They will often be as bare bones as possible, and only have fast NICs.
+A thick client is a business workstation that is not virtualized. They often are as barebones as possible up to the point at which they can run their intended applications.
+A home server is exactly what the name implies. They can be used for storage, as a web or print server, or be used for various other applications. They should be pretty beefy, with a strong processor, a lot of RAM, a lot of fast storage, and a fast NIC.
+Industrial computers are used for their intended industrial applications. They are often built exactly to run their specific applications, and are built to be rugged, weather, dust, and blunt force impact resistant. They need a bright monitor that can be viewed outside or in high intensity lighting. Optionally external enclosures for input devices (mouse and keyboard). They should have air filters in their cases.
+A mobile computer is a computer that is easily used for it’s intended purpose on the go. It should be lightweight, power efficient, maybe have mobile internet capabilities.
+Remember to be as green as possible when building a computer.
+
+MOBO, chipset and CPU are closely related to one another. And are often mutually exclusive. Intel chips use their respective sockets. And the same with AMD. Certain chipsets lock in certain technical capabilities. Some sockets won’t run the newest USB type or PCI-e iteration. Chipset should be chosen on what the use case calls for/customer needs. The process of the CPU (measured in nanometers but not literally) is important when choosing a CPU. The smaller than nm process, the more transistors are fit onto a chip. Smaller process also can contribute to less heat. Chipset also controls what type of memory can be used. Certain motherboards the use the same chipset also can be a deciding factor in the amount of memory a computer can use, even if they have the same amount of slots. Take advantage of dual/triple/quad/multi channeling when possible. When possible always use the same RAM from the same kit. Each motherboard may have different preferred slots. Other factors involved in motherboard choice may be: form factor, whether the CPU is installed with the board. Cooling. And types of I/O and ports.
+When building a storage subsystem the customer’s needs are most important. How much data, how long will it be stored, and how long before the customer thinks they will need to upgrade?
+“Internal connectivity” refers to SATA or M.2 interfaces. “Internal power” refers to SATA or molex power cables/connectors. “Internal physical size” refers to the size of the drive (i.e. 2.5”, 3.5” etc.). “External connectivity” refers to the output of storage, USB, FireWire, eSATA, or other standards. “External power” refers to any sort of external power delivery cables. “Storage technology” refers to the actual technology. This includes SATA 1.5Gb/s (SATA 1), SATA 3Gb/s (SATA 2), SATA 6Gb/s (SATA 3), flash memory/SSDs, M.2 NVME, or hybrid drives. “Storage device speed” refers to the speed of the device, on HDDs it will be the RPM of the drive and on SSDs it will be the transfer speed. “Optical drive capability” means that the drive is either read-only or read/write capable. “Optical drive technology” means read-violet or blue-laser technologies. “Drive buffer” refers to the buffer of the drive which can increase the transfer rate. External considerations may include if the drive is stored externally, what other devices share the same ports, and if the external drive can be made internal.
+
+Whenever a computer is down. The business is losing money.
+Never assume anything.
+Use all your available resources when troubleshooting a computer: any manuals/documentation, five senses, other technicians, previous customer and device history, online information, and information from anyone that could prove useful.
+Have a positive attitude, and be kind. It can go a long way.
+Never assume anything.
+
+Identify
+Hypothesise
+Test the hypothesis
+Establish a plan of action
+Verify full system functionality
+Implement preventative measures
+Document anything useful
+
+Upon reading the chapter and based on prior knowledge. Probably the CPU, MOBO, and the PSU. RAM is also a contender. CPU, MOBO, and RAM are obvious. But, a system needs a good, reliable PSU as well. Which I feel is often neglected. I think this goes for any computer.
+
+The last time I had a memorable error with my computer, it was about a month or two ago. When I booted up my computer, my display was messed up, my resolutions were the wrong size. I couldn’t change any of that. I followed similar steps in this tutorial. I had just updated my NVIDIA drivers the night before, and I figured that was probably the issue. So, I Googled the terminal command to find out which graphics drivers were being used (specifically for a Ubuntu/Debian based distro). And I was able to confirm that the default Linux/open source drivers were currently being used. I was able to downgrade to the older version of the drivers and troubleshoot the rest of the issue from there. It ended up being a compatibility error with the specific version of the custom Linux kernel (Xanmod) I am running and NVIDIA’s Linux drivers. I figured this out by trying to reinstall the newer drivers and having it error out in the terminal due to a kernel issue which I Googled. I reverted to the LTS version of the kernel, and installed the graphics drivers. And then when the issue got patched I switched to the regularly updated version of the Xanmod kernel.
+I had been taught a similar theory about troubleshooting in a computer programming course I took in high school. This definitely enabled me to figure out the issue more efficiently.
