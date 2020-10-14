@@ -103,6 +103,38 @@ https://www.amd.com/en/products/cpu/amd-ryzen-threadripper-3990x
 https://www.techpowerup.com/cpu-specs/ryzen-threadripper-3990x.c2271
 https://www.intel.com/content/www/us/en/products/processors/core/i9-processors/i9-10900k.html
 
+# Process Lab: Accessing Data In Memory 
+https://docs.google.com/document/d/1VYcguI2Kt8hMjsnC1V4RXaE0Vi_OP38ZvEDbBYIGXW8/edit?usp=sharing
+I'm not sure how to upload the images so here is the link to the Google Doc.
+
+# Lab #4
+Liam Mulholland
+SYS 140
+Chapter 7 Lab
+10/06/20
+
+One of the drives in my computer is a  3TB WD Red NAS HDD. It spins at 5400 RPM, and it is not much different than a normal desktop HDD, even though it’s intended purpose was for NAS systems. I use this drive mostly for storing games. It is a 3.5in drive, and it uses a SATA 6Gb/s interface.
+A track is to a HDD platter, as a groove is to a record. A cylinder is a group of matching tracks in a HDD’s multiple platters. Cylinder 0 refers to every single track 0 in a HDD. A sector is a 512B division of a HDD, if I recall, it is the physical division in a HDD. A cluster is a group of sectors.
+Some high performance HDDs have caches so that if one piece of data keeps getting called, it can store it in a place where it can deliver it faster. It just acts as having another level of cache so the disk doesn’t have to search for some small piece of data constantly.
+
+
+https://www.newegg.com/black-wd6003fzbx-6tb/p/234-000G-000W5
+This is a current, top of the line consumer/business HDD. It can store 6TB of data. It runs at 7200 RPMs. It uses a 6Gb/s SATA interface. And it has 256MB of cache.
+https://www.newegg.com/red-wd30efax-3tb/p/N82E16822234410
+This is the HDD I own, that I described above. It’s a WD Red NAS HDD. It has a 3TB capacity. It spins at 5400 RPMs. It uses a 6Gb/s SATA interface. And it has a 256MB cache like the WD Black drive.
+https://www.newegg.com/western-digital-blue-4tb/p/N82E16820250121
+This is a consumer grade WD Blue SSD. It has a capacity of 4TB. It has a sequential read/write speed of 560 MB/s and 530 MB/s respectively. It doesn’t have a cache.
+
+
+An SSD is a solid state drive. It stores it’s data on NAND flash instead of platters. This means that there are no moving parts, meaning that it’s silent, it doesn’t have the risk of failures that are common among hard drives (moving/dropping them, magnets, and moving parts breaking). They are also MUCH faster.
+To make this interesting, I will be looking at a ADATA 2.5in SSD from NewEgg and a [AliExpress] 2.5in SSD.
+https://www.aliexpress.com/item/1005001323004544.html
+First is the AliExpress SSD. LinusTechTips did a review of a very similar model from the same company, and I will link the video below as I will cite information from it. According to the AliExpress page, it has sequential reads and writes comparable to a WD Blue. But, LinusTechTips tested it and got results in the range of 10-80 MB/s. This is mostly due to the lack of a DRAM controller. The first size they sell is a 128GB drive for $18.
+https://www.newegg.com/adata-ultimate-su800-128gb/p/N82E16820215015
+This is the ADATA SSD. It has advertised speeds of ~500 MB/s read and write. This is probably more accurate than the KingSpec SSD, as I own an ADATA SSD and it’s very fast. It is also a 128GB SSD. It is only $8 more, though. The ADATA SSD offers 3D NAND flash memory. As well as enhanced RAID compatibility and reliability. The ADATA SSD’s advertising is also written in grammatically correct English.
+Cloud storage is good for transferring smaller amounts of data between two computers or storing it somewhere more reliable than personal storage. Although because it is accessed via the internet, it can be more easily hacked into than a physical drive. As well as being restricted by internet speeds, which are often much slower than on-site drives. I use Google Drive for school related applications. And I backup some photos and videos on Snapchat’s cloud photo/video storage feature.
+NAS is “network attached storage” meaning a storage device attached to a computer network. SAN is a storage area network.
+Fragmentation occurs when a single file gets fragmented among different clusters of sectors. This slows down the drive, as it has to go through different sectors to access one file. Defragmentation is rearranging files so that they are in the same/similar clusters. 
 
 
 
