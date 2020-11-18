@@ -136,6 +136,26 @@ Cloud storage is good for transferring smaller amounts of data between two compu
 NAS is “network attached storage” meaning a storage device attached to a computer network. SAN is a storage area network.
 Fragmentation occurs when a single file gets fragmented among different clusters of sectors. This slows down the drive, as it has to go through different sectors to access one file. Defragmentation is rearranging files so that they are in the same/similar clusters. 
 
+## Lab #5:
+In this lab I specced out a computer, and it’s prices and why the parts were good for the purpose of the computer.
+
+## Lab #6:
+In this lab I got familiarized and learned how to use some of Microsoft’s Windows Systeminternals tools.
+Private bytes is the memory that a program has all to itself, that cannot be used by another process. Whereas the working set are the pages of memory that a program has recently used.
+To run DU you need to open a Command Prompt as Administrator, and find the directory that you want to investigate. You then run the disk usage program, with -c allowing you to output the results to a .CSV file. And -l allows you to specify a subdirectory.
+I ran into an issue where I was unable to figure out how to use the -c and -l parameters correctly, I did not resolve this problem.
+
+## I/O:
+In this activity we were tasked to write about an Input/Output device that we think will become important in the coming years. I wrote about haptic feedback.
+
+## Lab #7b:
+In this lab we created our very own Xubuntu virtual machines. I used QEMU instead of VirutalBox or VMWare.
+
+## Lab #8a:
+In lab #8a we experimented with the commands nslookup and tracert. Nslookup is used to identify the IP address belonging to a hostname or URL this does this in only a few lines. And tracert is used to trace the route a packet takes in its steps to get to a destination. It gives you information about the hops and the destination, how long it takes to get between each hop, and more.
+The ping commands allow you to see if you can connect to a specific IP address. It does this by sending a packet out and letting you know if it gets there, and if it does; how long it takes.
+
+
 
 
 
@@ -239,7 +259,7 @@ A drive array is where you have two or more drives acting as one. Depending on t
 
 Small tracks in the hard drive, like grooves in a record. Track 0 is the most outer track, and they are numbered up from there. A cylinder is the same track, but on every individual platter in the drive. Cylinder 0 is every track 0 in a HDD. Clusters are a group of sectors. The OS sets aside one cluster for every file.
 
-# Lab Journal #5
+# Reading Journal #5
 
 Bloom's Taxonomy:
 Remembering
@@ -285,7 +305,7 @@ Upon reading the chapter and based on prior knowledge. Probably the CPU, MOBO, a
 The last time I had a memorable error with my computer, it was about a month or two ago. When I booted up my computer, my display was messed up, my resolutions were the wrong size. I couldn’t change any of that. I followed similar steps in this tutorial. I had just updated my NVIDIA drivers the night before, and I figured that was probably the issue. So, I Googled the terminal command to find out which graphics drivers were being used (specifically for a Ubuntu/Debian based distro). And I was able to confirm that the default Linux/open source drivers were currently being used. I was able to downgrade to the older version of the drivers and troubleshoot the rest of the issue from there. It ended up being a compatibility error with the specific version of the custom Linux kernel (Xanmod) I am running and NVIDIA’s Linux drivers. I figured this out by trying to reinstall the newer drivers and having it error out in the terminal due to a kernel issue which I Googled. I reverted to the LTS version of the kernel, and installed the graphics drivers. And then when the issue got patched I switched to the regularly updated version of the Xanmod kernel.
 I had been taught a similar theory about troubleshooting in a computer programming course I took in high school. This definitely enabled me to figure out the issue more efficiently.
 
-# Lab Journal #6
+# Reading Journal #6
 
 11/04/20
 
