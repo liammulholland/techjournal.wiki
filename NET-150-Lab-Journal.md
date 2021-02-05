@@ -1,1 +1,4 @@
 NET-150 Tech Journal
+
+# Lab 1.1
+In this lab we ran basic networking commands. Such as "ipconfig"/"ifconfig" which tells you networking information about your device. "ping" which tests connectivity between your device and another device/server/etc. "traceroute" which shows the route your packets take to reach a destination and how long it takes to get them between each hop. Lastly, we used "nslookup" to look up the IP adress behind the domains "www.google.com" and "www.champlain.edu". To open a command prompt on Windows you can open one through run, through Window's search, and many other ways that include mouses and those that do not. I have a button binded on my Pop-OS machine which uses the pause-break key to open a Bash Terminal.
