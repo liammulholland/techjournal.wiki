@@ -8,3 +8,6 @@ There are many useful commands that are specific to Linux based operating system
 
 # Lab 2.2
 In this lab we used Wireshark to sniff out the packets that were pinging between us and a neighboring system. We first installed Wireshark, we used the "-y" argument in Apt to bypass the verification of "y/n" that we do want to install the application. We then added our user to the group of users that can use Wireshark. In order to update this change, we had to log out and log back into our user. We then opened Wireshark once we were logged back in, and we started sniffing packets on our "ens160" virtual ethernet NIC. We then sent a ping to our classes virtual gateway. After this we looked at the details of the packets sent and received in the ping. I sorted the packets by type, looking exclusively for ICMP packets in order to make this easier. I have previously used Wireshark to find the locations of tech support scammers (in secure virtual machines). Also to use in network diagnostics. I can attest to it's usefulness in computer networking.
+
+# Lab 3.1
+In this lab we observed ARP requests. We looked at the messages between systems asking which system's IP is associated with what MAC. A key thing in this lab was clearing our ARP cache. This is done by using the command "ip -s neigh flush all", this command needs to be ran as a superuser.
